@@ -1,0 +1,27 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Datasets and generated experiment outputs
+data/
+outputs/
+*.npz
+*.npy
+*.pkl
+*.bz2
+*.nc
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
